@@ -1,0 +1,14 @@
+/mnt/workspace/C#/Veeam/bin/Debug/net9.0/Veeam
+/mnt/workspace/C#/Veeam/bin/Debug/net9.0/Veeam.deps.json
+/mnt/workspace/C#/Veeam/bin/Debug/net9.0/Veeam.runtimeconfig.json
+/mnt/workspace/C#/Veeam/bin/Debug/net9.0/Veeam.dll
+/mnt/workspace/C#/Veeam/bin/Debug/net9.0/Veeam.pdb
+/mnt/workspace/C#/Veeam/obj/Debug/net9.0/Veeam.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/workspace/C#/Veeam/obj/Debug/net9.0/Veeam.AssemblyInfoInputs.cache
+/mnt/workspace/C#/Veeam/obj/Debug/net9.0/Veeam.AssemblyInfo.cs
+/mnt/workspace/C#/Veeam/obj/Debug/net9.0/Veeam.csproj.CoreCompileInputs.cache
+/mnt/workspace/C#/Veeam/obj/Debug/net9.0/Veeam.dll
+/mnt/workspace/C#/Veeam/obj/Debug/net9.0/refint/Veeam.dll
+/mnt/workspace/C#/Veeam/obj/Debug/net9.0/Veeam.pdb
+/mnt/workspace/C#/Veeam/obj/Debug/net9.0/Veeam.genruntimeconfig.cache
+/mnt/workspace/C#/Veeam/obj/Debug/net9.0/ref/Veeam.dll
